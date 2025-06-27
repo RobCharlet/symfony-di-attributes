@@ -4,15 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8ec4cf54-c82f-4f68-a692-681abf4590a9" name="Changes" comment="- Initialize Symfony project with default configuration, environment files, and basic ButtonRemote structure.&#10;- Create a button remote command pattern">
+    <list default="true" id="8ec4cf54-c82f-4f68-a692-681abf4590a9" name="Changes" comment="Fix: Tag button services and simplify dependency injection using tagged interfaces in ButtonRemote.">
+      <change afterPath="$PROJECT_DIR$/src/Remote/Button/MuteButton.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Remote/Button/ButtonInterface.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Remote/Button/ButtonInterface.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Controller/RemoteController.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Controller/RemoteController.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Remote/Button/ChannelDownButton.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Remote/Button/ChannelDownButton.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Remote/Button/ChannelUpButton.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Remote/Button/ChannelUpButton.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Remote/Button/PowerButton.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Remote/Button/PowerButton.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Remote/Button/VolumeDownButton.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Remote/Button/VolumeDownButton.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Remote/Button/VolumeUpButton.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Remote/Button/VolumeUpButton.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Remote/ButtonRemote.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Remote/ButtonRemote.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/index.html.twig" beforeDir="false" afterPath="$PROJECT_DIR$/templates/index.html.twig" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tutorial/mute.svg" beforeDir="false" afterPath="$PROJECT_DIR$/assets/icons/mute.svg" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -115,6 +118,7 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/assets/icons" />
       <recent name="$PROJECT_DIR$/src/Remote/Button" />
     </key>
   </component>
@@ -141,7 +145,7 @@
       <updated>1750853709782</updated>
       <workItem from="1750853710877" duration="13322000" />
       <workItem from="1750942815407" duration="59000" />
-      <workItem from="1750942913631" duration="12540000" />
+      <workItem from="1750942913631" duration="15486000" />
     </task>
     <task id="LOCAL-00001" summary="- Initialize Symfony project with default configuration, environment files, and basic ButtonRemote structure.&#10;- Create a button remote command pattern">
       <option name="closed" value="true" />
@@ -151,7 +155,15 @@
       <option name="project" value="LOCAL" />
       <updated>1751014751424</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Fix: Tag button services and simplify dependency injection using tagged interfaces in ButtonRemote.">
+      <option name="closed" value="true" />
+      <created>1751016784085</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1751016784085</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -180,7 +192,9 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="- Initialize Symfony project with default configuration, environment files, and basic ButtonRemote structure.&#10;- Create a button remote command pattern" />
-    <option name="LAST_COMMIT_MESSAGE" value="- Initialize Symfony project with default configuration, environment files, and basic ButtonRemote structure.&#10;- Create a button remote command pattern" />
+    <MESSAGE value="Fix: Tag button services and simplify dependency injection using tagged interfaces in ButtonRemote." />
+    <MESSAGE value="Add priorities to button services, integrate buttons into RemoteController, and dynamically render buttons in the template." />
+    <option name="LAST_COMMIT_MESSAGE" value="Add priorities to button services, integrate buttons into RemoteController, and dynamically render buttons in the template." />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
