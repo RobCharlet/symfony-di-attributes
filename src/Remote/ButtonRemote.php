@@ -2,6 +2,7 @@
 
 namespace App\Remote;
 
+use App\Remote\Button\ButtonInterface;
 use App\Remote\Button\ChannelDownButton;
 use App\Remote\Button\ChannelUpButton;
 use App\Remote\Button\PowerButton;
@@ -29,13 +30,8 @@ final readonly class ButtonRemote
          * - Lazy loading des services
          * - Type safety via le container
          */
-        #[AutowireLocator([
-            'power' => PowerButton::class,
-            'channel-up' => ChannelUpButton::class,
-            'channel-down' => ChannelDownButton::class,
-            'volume-up' => VolumeUpButton::class,
-            'volume-down' => VolumeDownButton::class,
-        ])]
+        #[AutowireLocator(ButtonInterface::class)]
+        // Symfony injecte un ServiceLocator contenant tous les services tagués via l’interface
         private readonly ContainerInterface $container,
     )
     {

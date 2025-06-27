@@ -4,7 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8ec4cf54-c82f-4f68-a692-681abf4590a9" name="Changes" comment="" />
+    <list default="true" id="8ec4cf54-c82f-4f68-a692-681abf4590a9" name="Changes" comment="- Initialize Symfony project with default configuration, environment files, and basic ButtonRemote structure.&#10;- Create a button remote command pattern">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Remote/Button/ButtonInterface.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Remote/Button/ButtonInterface.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Remote/Button/ChannelDownButton.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Remote/Button/ChannelDownButton.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Remote/Button/ChannelUpButton.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Remote/Button/ChannelUpButton.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Remote/Button/PowerButton.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Remote/Button/PowerButton.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Remote/Button/VolumeDownButton.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Remote/Button/VolumeDownButton.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Remote/Button/VolumeUpButton.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Remote/Button/VolumeUpButton.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Remote/ButtonRemote.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Remote/ButtonRemote.php" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -100,7 +109,7 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "preferences.keymap",
+    "settings.editor.selected.configurable": "reference.settingsdialog.IDE.editor.colors.Color Scheme Font",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
@@ -132,12 +141,46 @@
       <updated>1750853709782</updated>
       <workItem from="1750853710877" duration="13322000" />
       <workItem from="1750942815407" duration="59000" />
-      <workItem from="1750942913631" duration="10614000" />
+      <workItem from="1750942913631" duration="12540000" />
     </task>
+    <task id="LOCAL-00001" summary="- Initialize Symfony project with default configuration, environment files, and basic ButtonRemote structure.&#10;- Create a button remote command pattern">
+      <option name="closed" value="true" />
+      <created>1751014751424</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1751014751424</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="OPEN_GENERIC_TABS">
+      <map>
+        <entry key="4e1b57cf-07c6-4fee-9377-699d7d42b858" value="TOOL_WINDOW" />
+      </map>
+    </option>
+    <option name="TAB_STATES">
+      <map>
+        <entry key="4e1b57cf-07c6-4fee-9377-699d7d42b858">
+          <value>
+            <State />
+          </value>
+        </entry>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="- Initialize Symfony project with default configuration, environment files, and basic ButtonRemote structure.&#10;- Create a button remote command pattern" />
+    <option name="LAST_COMMIT_MESSAGE" value="- Initialize Symfony project with default configuration, environment files, and basic ButtonRemote structure.&#10;- Create a button remote command pattern" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
