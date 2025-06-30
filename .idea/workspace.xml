@@ -4,10 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8ec4cf54-c82f-4f68-a692-681abf4590a9" name="Changes" comment="Refactor ServiceCollectionInterface, Refactor&#10; button service tagging with priorities, add MuteButton, and dynamically render buttons in Twig templates.">
+    <list default="true" id="8ec4cf54-c82f-4f68-a692-681abf4590a9" name="Changes" comment="Refactor: Replace AutowireServiceClosure with AutowireCallable for ParentalControls in VolumeUpButton">
+      <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dependency-injection-attributes.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dependency-injection-attributes.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/php.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/php.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Controller/RemoteController.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Controller/RemoteController.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/composer.json" beforeDir="false" afterPath="$PROJECT_DIR$/composer.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/composer.lock" beforeDir="false" afterPath="$PROJECT_DIR$/composer.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Remote/ButtonRemote.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Remote/ButtonRemote.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Remote/LoggerRemote.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Remote/LoggerRemote.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/symfony.lock" beforeDir="false" afterPath="$PROJECT_DIR$/symfony.lock" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -82,6 +88,9 @@
       <path value="$PROJECT_DIR$/vendor/symfony/polyfill-mbstring" />
       <path value="$PROJECT_DIR$/vendor/symfony/polyfill-intl-grapheme" />
       <path value="$PROJECT_DIR$/vendor/doctrine/lexer" />
+      <path value="$PROJECT_DIR$/vendor/symfony/rate-limiter" />
+      <path value="$PROJECT_DIR$/vendor/symfony/options-resolver" />
+      <path value="$PROJECT_DIR$/vendor/symfony/lock" />
     </include_path>
   </component>
   <component name="ProjectColorInfo">{
@@ -143,7 +152,7 @@
       <workItem from="1750942815407" duration="59000" />
       <workItem from="1750942913631" duration="16879000" />
       <workItem from="1751270257073" duration="2190000" />
-      <workItem from="1751273312316" duration="4200000" />
+      <workItem from="1751273312316" duration="20480000" />
     </task>
     <task id="LOCAL-00001" summary="- Initialize Symfony project with default configuration, environment files, and basic ButtonRemote structure.&#10;- Create a button remote command pattern">
       <option name="closed" value="true" />
@@ -169,7 +178,63 @@
       <option name="project" value="LOCAL" />
       <updated>1751020036261</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Add LoggerRemote decorator and RemoteInterface to add button logging without breaking SRP">
+      <option name="closed" value="true" />
+      <created>1751278553128</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1751278553128</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Enhance LoggerRemote: introduce 'button' logging channel by using Enforced autowiring attribute.">
+      <option name="closed" value="true" />
+      <created>1751289481379</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1751289481379</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Feat: &#10;- Add DiagnosticsButton with #[When] attribute&#10;- Exclude mute button from registring with #[Exclude]">
+      <option name="closed" value="true" />
+      <created>1751290268688</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1751290268688</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Feat: Add ParentalControls service and integrate with VolumeUpButton using Lazy injection">
+      <option name="closed" value="true" />
+      <created>1751297372045</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1751297372045</updated>
+    </task>
+    <task id="LOCAL-00008" summary="Refactor: Replace Lazy injection with AutowireServiceClosure for ParentalControls in VolumeUpButton">
+      <option name="closed" value="true" />
+      <created>1751297574816</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1751297574816</updated>
+    </task>
+    <task id="LOCAL-00009" summary="Refactor: Replace Lazy injection with AutowireServiceClosure for ParentalControls in VolumeUpButton">
+      <option name="closed" value="true" />
+      <created>1751297617527</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1751297617527</updated>
+    </task>
+    <task id="LOCAL-00010" summary="Refactor: Replace AutowireServiceClosure with AutowireCallable for ParentalControls in VolumeUpButton">
+      <option name="closed" value="true" />
+      <created>1751297982739</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1751297982739</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -201,7 +266,16 @@
     <MESSAGE value="Fix: Tag button services and simplify dependency injection using tagged interfaces in ButtonRemote." />
     <MESSAGE value="Add priorities to button services, integrate buttons into RemoteController, and dynamically render buttons in the template." />
     <MESSAGE value="Refactor ServiceCollectionInterface, Refactor&#10; button service tagging with priorities, add MuteButton, and dynamically render buttons in Twig templates." />
-    <option name="LAST_COMMIT_MESSAGE" value="Refactor ServiceCollectionInterface, Refactor&#10; button service tagging with priorities, add MuteButton, and dynamically render buttons in Twig templates." />
+    <MESSAGE value="Introduce LoggerRemote and RemoteInterface for enhanced button press logging and streamline dependency injection integration." />
+    <MESSAGE value="Add LoggerRemote decorator and RemoteInterface to add button logging without breaking SRP" />
+    <MESSAGE value="Update LoggerRemote decorator with priority and enforce 'buttonLogger' autowiring; add 'button' Monolog channel" />
+    <MESSAGE value="Enhance LoggerRemote: introduce 'button' logging channel by using Enforced autowiring attribute." />
+    <MESSAGE value="Add DiagnosticsButton, update MuteButton with new attributes, and relocate diagnostics icon." />
+    <MESSAGE value="Feat: &#10;- Add DiagnosticsButton with #[When] attribute&#10;- Exclude mute button from registring with #[Exclude]" />
+    <MESSAGE value="Feat: Add ParentalControls service and integrate with VolumeUpButton using Lazy injection" />
+    <MESSAGE value="Refactor: Replace Lazy injection with AutowireServiceClosure for ParentalControls in VolumeUpButton" />
+    <MESSAGE value="Refactor: Replace AutowireServiceClosure with AutowireCallable for ParentalControls in VolumeUpButton" />
+    <option name="LAST_COMMIT_MESSAGE" value="Refactor: Replace AutowireServiceClosure with AutowireCallable for ParentalControls in VolumeUpButton" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

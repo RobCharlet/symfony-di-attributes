@@ -15,7 +15,7 @@ use Symfony\Contracts\Service\ServiceCollectionInterface;
  * Utilise le Service Locator pattern via AutowireLocator
  */
 #[AsAlias] // Tells Symfony "when you need to autowire a RemoteInterface
-// use ButtonRemote
+// use ButtonRemote or his decorated class
 final readonly class ButtonRemote implements RemoteInterface
 {
     public function __construct(

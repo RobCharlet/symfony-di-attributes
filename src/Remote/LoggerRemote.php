@@ -7,14 +7,14 @@ use Symfony\Component\DependencyInjection\Attribute\AsDecorator;
 use Symfony\Component\DependencyInjection\Attribute\Target;
 
 #[AsDecorator(ButtonRemote::class, priority: 5)]
-class LoggerRemote implements RemoteInterface
+final class LoggerRemote implements RemoteInterface
 {
     public function __construct(
         // Enforce autowiring for $buttonLogger service
         // Replace named autowiring LoggerInterface $buttonLogger
         #[Target('buttonLogger')]
         private readonly LoggerInterface $logger,
-        private readonly ButtonRemote $inner
+        private readonly RemoteInterface $inner
     )
     {
     }
