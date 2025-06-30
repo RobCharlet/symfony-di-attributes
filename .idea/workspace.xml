@@ -4,18 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8ec4cf54-c82f-4f68-a692-681abf4590a9" name="Changes" comment="Fix: Tag button services and simplify dependency injection using tagged interfaces in ButtonRemote.">
-      <change afterPath="$PROJECT_DIR$/src/Remote/Button/MuteButton.php" afterDir="false" />
+    <list default="true" id="8ec4cf54-c82f-4f68-a692-681abf4590a9" name="Changes" comment="Refactor ServiceCollectionInterface, Refactor&#10; button service tagging with priorities, add MuteButton, and dynamically render buttons in Twig templates.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Controller/RemoteController.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Controller/RemoteController.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Remote/Button/ChannelDownButton.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Remote/Button/ChannelDownButton.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Remote/Button/ChannelUpButton.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Remote/Button/ChannelUpButton.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Remote/Button/PowerButton.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Remote/Button/PowerButton.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Remote/Button/VolumeDownButton.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Remote/Button/VolumeDownButton.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Remote/Button/VolumeUpButton.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Remote/Button/VolumeUpButton.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Remote/ButtonRemote.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Remote/ButtonRemote.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/templates/index.html.twig" beforeDir="false" afterPath="$PROJECT_DIR$/templates/index.html.twig" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tutorial/mute.svg" beforeDir="false" afterPath="$PROJECT_DIR$/assets/icons/mute.svg" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -96,26 +88,30 @@
   &quot;associatedIndex&quot;: 3
 }</component>
   <component name="ProjectId" id="2z02XWB5Z22YYG5Yyh9eNwvO23Z" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
-    "git-widget-placeholder": "main",
-    "last_opened_file_path": "/Users/Robin1/Travail/symfony/dependency-injection-attributes",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "reference.settingsdialog.IDE.editor.colors.Color Scheme Font",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/Robin1/Travail/symfony/dependency-injection-attributes&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settingsdialog.IDE.editor.colors.Color Scheme Font&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/assets/icons" />
@@ -131,8 +127,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-b26f3e71634d-JavaScript-PS-251.26094.133" />
-        <option value="bundled-php-predefined-a98d8de5180a-c5828cf854d9-com.jetbrains.php.sharedIndexes-PS-251.26094.133" />
+        <option value="bundled-js-predefined-d6986cc7102b-6be00b7b0f42-JavaScript-PS-252.23591.32" />
+        <option value="bundled-php-predefined-a98d8de5180a-8e9828829193-com.jetbrains.php.sharedIndexes-PS-252.23591.32" />
       </set>
     </attachedChunks>
   </component>
@@ -145,7 +141,9 @@
       <updated>1750853709782</updated>
       <workItem from="1750853710877" duration="13322000" />
       <workItem from="1750942815407" duration="59000" />
-      <workItem from="1750942913631" duration="15486000" />
+      <workItem from="1750942913631" duration="16879000" />
+      <workItem from="1751270257073" duration="2190000" />
+      <workItem from="1751273312316" duration="4200000" />
     </task>
     <task id="LOCAL-00001" summary="- Initialize Symfony project with default configuration, environment files, and basic ButtonRemote structure.&#10;- Create a button remote command pattern">
       <option name="closed" value="true" />
@@ -163,7 +161,15 @@
       <option name="project" value="LOCAL" />
       <updated>1751016784085</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Refactor ServiceCollectionInterface, Refactor&#10; button service tagging with priorities, add MuteButton, and dynamically render buttons in Twig templates.">
+      <option name="closed" value="true" />
+      <created>1751020036261</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1751020036261</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -194,7 +200,8 @@
     <MESSAGE value="- Initialize Symfony project with default configuration, environment files, and basic ButtonRemote structure.&#10;- Create a button remote command pattern" />
     <MESSAGE value="Fix: Tag button services and simplify dependency injection using tagged interfaces in ButtonRemote." />
     <MESSAGE value="Add priorities to button services, integrate buttons into RemoteController, and dynamically render buttons in the template." />
-    <option name="LAST_COMMIT_MESSAGE" value="Add priorities to button services, integrate buttons into RemoteController, and dynamically render buttons in the template." />
+    <MESSAGE value="Refactor ServiceCollectionInterface, Refactor&#10; button service tagging with priorities, add MuteButton, and dynamically render buttons in Twig templates." />
+    <option name="LAST_COMMIT_MESSAGE" value="Refactor ServiceCollectionInterface, Refactor&#10; button service tagging with priorities, add MuteButton, and dynamically render buttons in Twig templates." />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

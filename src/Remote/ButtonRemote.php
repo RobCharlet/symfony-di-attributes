@@ -5,6 +5,7 @@ namespace App\Remote;
 use App\Remote\Button\ButtonInterface;
 use Psr\Container\ContainerExceptionInterface;
 use Psr\Container\NotFoundExceptionInterface;
+use Symfony\Component\DependencyInjection\Attribute\AsAlias;
 use Symfony\Component\DependencyInjection\Attribute\AutowireLocator;
 use Symfony\Contracts\Service\ServiceCollectionInterface;
 
@@ -13,7 +14,9 @@ use Symfony\Contracts\Service\ServiceCollectionInterface;
  * Sert de télécommande qui délègue les actions aux boutons appropriés
  * Utilise le Service Locator pattern via AutowireLocator
  */
-final readonly class ButtonRemote
+#[AsAlias] // Tells Symfony "when you need to autowire a RemoteInterface
+// use ButtonRemote
+final readonly class ButtonRemote implements RemoteInterface
 {
     public function __construct(
         /**
