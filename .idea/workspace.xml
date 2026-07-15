@@ -4,16 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8ec4cf54-c82f-4f68-a692-681abf4590a9" name="Changes" comment="Refactor: Replace AutowireServiceClosure with AutowireCallable for ParentalControls in VolumeUpButton">
-      <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" afterPath="$PROJECT_DIR$/.env" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dependency-injection-attributes.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dependency-injection-attributes.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/php.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/php.xml" afterDir="false" />
+    <list default="true" id="8ec4cf54-c82f-4f68-a692-681abf4590a9" name="Changes" comment="Feat: Add RateLimiterRemote decorator and integrate rate-limiting with ButtonRemote using the Symfony RateLimiter component. Configure locks with Symfony Lock component.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/composer.json" beforeDir="false" afterPath="$PROJECT_DIR$/composer.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/composer.lock" beforeDir="false" afterPath="$PROJECT_DIR$/composer.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Remote/ButtonRemote.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Remote/ButtonRemote.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Remote/LoggerRemote.php" beforeDir="false" afterPath="$PROJECT_DIR$/src/Remote/LoggerRemote.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/symfony.lock" beforeDir="false" afterPath="$PROJECT_DIR$/symfony.lock" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -30,6 +22,7 @@
     <execution />
   </component>
   <component name="Git.Settings">
+    <branch-grouping />
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="PHP">
@@ -109,6 +102,7 @@
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;last_opened_file_path&quot;: &quot;/Users/Robin1/Travail/symfony/dependency-injection-attributes&quot;,
@@ -117,7 +111,7 @@
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settingsdialog.IDE.editor.colors.Color Scheme Font&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
 }</component>
@@ -136,8 +130,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-6be00b7b0f42-JavaScript-PS-252.23591.32" />
-        <option value="bundled-php-predefined-a98d8de5180a-8e9828829193-com.jetbrains.php.sharedIndexes-PS-252.23591.32" />
+        <option value="bundled-js-predefined-d6986cc7102b-e03c56caf84a-JavaScript-PS-252.23892.419" />
+        <option value="bundled-php-predefined-a98d8de5180a-c72577f2c82f-com.jetbrains.php.sharedIndexes-PS-252.23892.419" />
       </set>
     </attachedChunks>
   </component>
@@ -152,7 +146,17 @@
       <workItem from="1750942815407" duration="59000" />
       <workItem from="1750942913631" duration="16879000" />
       <workItem from="1751270257073" duration="2190000" />
-      <workItem from="1751273312316" duration="20480000" />
+      <workItem from="1751273312316" duration="20934000" />
+      <workItem from="1754043214216" duration="81000" />
+      <workItem from="1754043306917" duration="2763000" />
+      <workItem from="1757319581049" duration="177000" />
+      <workItem from="1757340864344" duration="12000" />
+      <workItem from="1757340902732" duration="250000" />
+      <workItem from="1757341164047" duration="198000" />
+      <workItem from="1757341370091" duration="2721000" />
+      <workItem from="1757348276762" duration="1397000" />
+      <workItem from="1757353364054" duration="2084000" />
+      <workItem from="1757403948613" duration="765000" />
     </task>
     <task id="LOCAL-00001" summary="- Initialize Symfony project with default configuration, environment files, and basic ButtonRemote structure.&#10;- Create a button remote command pattern">
       <option name="closed" value="true" />
@@ -234,28 +238,32 @@
       <option name="project" value="LOCAL" />
       <updated>1751297982739</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="Feat: Add RateLimiterRemote decorator and integrate rate-limiting with ButtonRemote using the Symfony RateLimiter component. Configure locks with Symfony Lock component.">
+      <option name="closed" value="true" />
+      <created>1751299819896</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1751299819896</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
-    <option name="OPEN_GENERIC_TABS">
-      <map>
-        <entry key="4e1b57cf-07c6-4fee-9377-699d7d42b858" value="TOOL_WINDOW" />
-      </map>
-    </option>
     <option name="TAB_STATES">
       <map>
-        <entry key="4e1b57cf-07c6-4fee-9377-699d7d42b858">
-          <value>
-            <State />
-          </value>
-        </entry>
         <entry key="MAIN">
           <value>
-            <State />
+            <State>
+              <option name="CUSTOM_BOOLEAN_PROPERTIES">
+                <map>
+                  <entry key="Show.Git.Branches" value="true" />
+                </map>
+              </option>
+            </State>
           </value>
         </entry>
       </map>
@@ -275,7 +283,8 @@
     <MESSAGE value="Feat: Add ParentalControls service and integrate with VolumeUpButton using Lazy injection" />
     <MESSAGE value="Refactor: Replace Lazy injection with AutowireServiceClosure for ParentalControls in VolumeUpButton" />
     <MESSAGE value="Refactor: Replace AutowireServiceClosure with AutowireCallable for ParentalControls in VolumeUpButton" />
-    <option name="LAST_COMMIT_MESSAGE" value="Refactor: Replace AutowireServiceClosure with AutowireCallable for ParentalControls in VolumeUpButton" />
+    <MESSAGE value="Feat: Add RateLimiterRemote decorator and integrate rate-limiting with ButtonRemote using the Symfony RateLimiter component. Configure locks with Symfony Lock component." />
+    <option name="LAST_COMMIT_MESSAGE" value="Feat: Add RateLimiterRemote decorator and integrate rate-limiting with ButtonRemote using the Symfony RateLimiter component. Configure locks with Symfony Lock component." />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
